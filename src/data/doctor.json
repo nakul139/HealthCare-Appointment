@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Anjali Mehta",
+    "specialization": "Cardiologist",
+    "image": "src/assets/360_F_220304581_3BRbk3UhoYrcVlt72fdBcVRHBtHAKuvD.webp",
+    "available": true,
+    "bio": "Experienced cardiologist with 10 years of practice."
+  },
+  {
+    "id": 2,
+    "name": "Dr. Rahul Singh",
+    "specialization": "Dermatologist",
+    "image": "src/assets/360_F_320557794_kSLuUabBAO0O3rPt1FUZoZgU1rE4Cc6m.webp",
+    "available": false,
+    "bio": "Skin care specialist known for modern treatments."
+  },
+  {
+    "id": 3,
+    "name": "Dr. Priya Sharma",
+    "specialization": "Pediatrician",
+    "image": "src/assets/portrait-of-beautiful-female-doctor-and-professional-nutritionist-in-uniform-arms-crossed-and-smiling-with-supplementary-foods-on-desk-for-healthy-diet-at-hospital-photo.webp",
+    "available": true,
+    "bio": "Caring pediatrician with a focus on child health."
+  },
+  {
+    "id": 4,
+    "name": "Dr. Vikram Patel",
+    "specialization": "Orthopedic Surgeon",
+    "image": "src/assets/portrait-of-indian-doctor.webp",
+    "available": true,
+    "bio": "Expert in bone and joint surgeries."
+  },
+  {
+    "id": 5,
+    "name": "Dr. Neha Gupta",
+    "specialization": "Gynecologist",
+    "image": "src/assets/portrait-female-doctor-stock-photo.webp  ",
+    "available": false,
+    "bio": "Experienced gynecologist with a focus"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Arjun Rao",
+    "specialization": "Neurologist",
+    "image": "src/assets/portrait-of-a-male-doctor.webp",
+    "available": true,
+    "bio": "Specializes in brain and nervous system disorders."
+  },
+  {
+    "id": 7,
+    "name": "Dr. Sita Verma",
+    "specialization": "General Practitioner",
+    "image": "src/assets/ai-generated-an-indian-young-female-doctor-isolated-on-light-blue-background-generated-by-artificial-intelligence-photo.webp",
+    "available": true,
+    "bio": "Provides comprehensive healthcare services."
+  },
+  {
+    "id": 8,
+    "name": "Dr. Karan Desai",
+    "specialization": "ENT Specialist",
+    "image": "src/assets/portrait-of-happy-friendly-male-indian-latin-doctor-medical-worker-wearing-white-coat-with-stethoscope-around-neck-standing-in-modern-private-clinic-looking-at-camera-medical-healthcare-concept-photo.webp",
+    "available": false,
+    "bio": "Expert in ear, nose, and throat conditions."
+  }
+]
